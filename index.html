@@ -10,9 +10,81 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=El+Messiri:wght@500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css?v=2" />
+  <link rel="stylesheet" href="assets/css/style.css?v=3" />
+  <noscript><style>#loader{display:none}body.is-loading{overflow-x:hidden;overflow-y:auto}</style></noscript>
 </head>
-<body>
+<body class="is-loading">
+
+  <!-- ================= CINEMATIC LOADER ================= -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__curtain loader__curtain--top"></div>
+    <div class="loader__curtain loader__curtain--bottom"></div>
+    <div class="loader__stage">
+      <div class="loader__beam"></div>
+      <svg class="loader__mark" viewBox="0 0 160 160" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg-loader" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f6e2b0" />
+            <stop offset=".5" stop-color="#d9b46a" />
+            <stop offset="1" stop-color="#9c7434" />
+          </linearGradient>
+        </defs>
+        <circle class="loader__ring" cx="80" cy="80" r="74" />
+        <circle class="loader__ring loader__ring--inner" cx="80" cy="80" r="66" />
+        <path class="loader__crown" d="M44 70 L52 40 L66 56 L80 30 L94 56 L108 40 L116 70 Z" />
+        <path class="loader__crown loader__crown--base" d="M46 78 H114" />
+        <text class="loader__yg" x="80" y="120" text-anchor="middle">YG</text>
+      </svg>
+      <div class="loader__brand">
+        <span class="loader__name">YOUSSEF&nbsp;GADIRI</span>
+        <span class="loader__tag">جلد طبيعي · صنعة راقية</span>
+      </div>
+      <div class="loader__progress"><span id="loaderBar"></span></div>
+      <div class="loader__count"><span id="loaderCount">0</span>%</div>
+    </div>
+    <div class="grain"></div>
+  </div>
+
+  <script>
+    (() => {
+      const loader = document.getElementById('loader');
+      const bar = document.getElementById('loaderBar');
+      const count = document.getElementById('loaderCount');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        loader.classList.add('is-gone');
+        document.body.classList.remove('is-loading');
+        return;
+      }
+
+      const start = performance.now();
+      const duration = 3300;
+      let frame;
+      function finish() {
+        cancelAnimationFrame(frame);
+        count.textContent = '100';
+        bar.style.transform = 'scaleX(1)';
+        loader.classList.add('is-done');
+        setTimeout(() => document.body.classList.remove('is-loading'), 350);
+        setTimeout(() => loader.classList.add('is-gone'), 1500);
+      }
+
+      function update(now) {
+        const progress = Math.min(1, (now - start) / duration);
+        const percent = String(Math.floor(progress * 100));
+        if (count.textContent !== percent) count.textContent = percent;
+        bar.style.transform = 'scaleX(' + progress + ')';
+        if (progress < 1) frame = requestAnimationFrame(update);
+      }
+
+      const timer = setTimeout(finish, duration);
+      frame = requestAnimationFrame(update);
+      loader.addEventListener('click', () => {
+        if (performance.now() - start < 1200 || loader.classList.contains('is-done')) return;
+        clearTimeout(timer);
+        finish();
+      });
+    })();
+  </script>
 
   <!-- ================= TOP BAR + HEADER ================= -->
   <div class="topbar">
