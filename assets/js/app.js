@@ -31,43 +31,43 @@
   const PRODUCTS = [
     { id: 'classic-black', group: 'classic', cat: 'men', color: 'black', price: 350,
       title: 'بوط كلاسيك — جلد طبيعي', badges: ['ضد الماء'], sizes: MEN, desc: CLASSIC_DESC,
-      img: 'images/p-black.jpg', gallery: ['images/p-black.jpg', 'images/hero-black.jpg', 'images/p-forest.jpg', 'images/hero-forest.jpg'] },
+      img: 'images/p-black.webp', gallery: ['images/p-black.webp', 'images/hero-black.webp', 'images/p-forest.webp', 'images/hero-forest.webp'] },
     { id: 'classic-brown', group: 'classic', cat: 'men', color: 'brown', price: 350,
       title: 'بوط كلاسيك — جلد طبيعي', badges: ['ضد الماء'], sizes: MEN, desc: CLASSIC_DESC,
-      img: 'images/p-brown.jpg', gallery: ['images/p-brown.jpg', 'images/hero-brown.jpg'] },
+      img: 'images/p-brown.webp', gallery: ['images/p-brown.webp', 'images/hero-brown.webp'] },
     { id: 'classic-camel', group: 'classic', cat: 'men', color: 'camel', price: 350,
       title: 'بوط كلاسيك — جلد طبيعي', badges: ['ضد الماء', 'جديد'], sizes: MEN, desc: CLASSIC_DESC,
-      img: 'images/p-camel.jpg', gallery: ['images/p-camel.jpg', 'images/hero-camel.jpg'] },
+      img: 'images/p-camel.webp', gallery: ['images/p-camel.webp', 'images/hero-camel.webp'] },
     { id: 'classic-olive', group: 'classic', cat: 'men', color: 'olive', price: 350,
       title: 'بوط كلاسيك — جلد طبيعي', badges: ['ضد الماء', 'جديد'], sizes: MEN, desc: CLASSIC_DESC,
-      img: 'images/p-olive.jpg', gallery: ['images/p-olive.jpg', 'images/hero-olive.jpg'] },
+      img: 'images/p-olive.webp', gallery: ['images/p-olive.webp', 'images/hero-olive.webp'] },
     { id: 'city-black', group: 'city', cat: 'men', color: 'black', price: 350,
       title: 'بوط سيتي — جلد أصلي', badges: ['جلد أصلي'], sizes: MEN,
       desc: 'بوط عصري بجلد أصلي ونعل طبي خفيف. كيجي مع الجينز ومع اللبسة الكلاسيكية، ومريح لنهار كامل ديال المشي.',
-      img: 'images/p-city.jpg', gallery: ['images/p-city.jpg'] },
+      img: 'images/p-city.webp', gallery: ['images/p-city.webp'] },
     { id: 'slipon-black', group: 'slipon', cat: 'men', color: 'black', price: 350,
       title: 'سليب أون — جلد طبيعي', badges: ['جديد'], sizes: MEN,
       desc: 'حذاء بلا خيوط، كيتلبس فثانية. جلد طبيعي محبب ونعل مريح — أناقة يومية بلا تعقيد.',
-      img: 'images/p-slipon.jpg', gallery: ['images/p-slipon.jpg'] },
+      img: 'images/p-slipon.webp', gallery: ['images/p-slipon.webp'] },
     { id: 'mule-black', group: 'mule', cat: 'women', color: 'black', price: 350,
       title: 'ميول سويد', badges: ['نسائي'], sizes: WOMEN,
       desc: 'ميول من السويد الناعم، خفيف ومريح، كيتلبس بسهولة ومناسب للخرجات اليومية.',
-      img: 'images/p-moc-black.jpg', gallery: ['images/p-moc-black.jpg', 'images/p-moc-all.jpg'] },
+      img: 'images/p-moc-black.webp', gallery: ['images/p-moc-black.webp', 'images/p-moc-all.webp'] },
     { id: 'mule-beige', group: 'mule', cat: 'women', color: 'beige', price: 350,
       title: 'ميول سويد', badges: ['نسائي'], sizes: WOMEN,
       desc: 'ميول من السويد الناعم، خفيف ومريح، كيتلبس بسهولة ومناسب للخرجات اليومية.',
-      img: 'images/p-moc-beige.jpg', gallery: ['images/p-moc-beige.jpg', 'images/p-moc-all.jpg'] },
+      img: 'images/p-moc-beige.webp', gallery: ['images/p-moc-beige.webp', 'images/p-moc-all.webp'] },
     { id: 'mule-choco', group: 'mule', cat: 'women', color: 'choco', price: 350,
       title: 'ميول سويد', badges: ['نسائي'], sizes: WOMEN,
       desc: 'ميول من السويد الناعم، خفيف ومريح، كيتلبس بسهولة ومناسب للخرجات اليومية.',
-      img: 'images/p-moc-brown.jpg', gallery: ['images/p-moc-brown.jpg', 'images/p-moc-all.jpg'] },
+      img: 'images/p-moc-brown.webp', gallery: ['images/p-moc-brown.webp', 'images/p-moc-all.webp'] },
   ];
 
   const HERO_SLIDES = [
-    { id: 'classic-black', img: 'images/hero-black.jpg' },
-    { id: 'classic-brown', img: 'images/hero-brown.jpg' },
-    { id: 'classic-camel', img: 'images/hero-camel.jpg' },
-    { id: 'classic-olive', img: 'images/hero-olive.jpg' },
+    { id: 'classic-black', img: 'images/hero-black.webp' },
+    { id: 'classic-brown', img: 'images/hero-brown.webp' },
+    { id: 'classic-camel', img: 'images/hero-camel.webp' },
+    { id: 'classic-olive', img: 'images/hero-olive.webp' },
   ];
 
   /* ---------------- helpers ---------------- */
@@ -84,79 +84,23 @@
   };
 
   /* =========================================================
-     LOADER — real preload + cinematic reveal
-     ========================================================= */
-  const loader = $('#loader');
-  const bar = $('#loaderBar');
-  const count = $('#loaderCount');
-  const assets = [...new Set([...HERO_SLIDES.map((s) => s.img), ...PRODUCTS.map((p) => p.img), 'images/hero-forest.jpg', 'images/p-slipon.jpg'])];
-  let loaded = 0;
-  let shown = 0;
-  const started = performance.now();
-  const MIN_TIME = 3300; // lets the crown + name animation finish before the curtains open
-
-  let last = performance.now();
-  // time-based (not frame-based) so the loader feels the same on a 30 fps phone and a 144 Hz screen
-  const tickCounter = (now = performance.now()) => {
-    const dt = Math.min(500, now - last);
-    last = now;
-    const target = (loaded / assets.length) * 100;
-    const timeCap = Math.min(100, ((now - started) / MIN_TIME) * 100);
-    const goal = Math.min(target, timeCap);
-    if (shown < goal) shown = Math.min(goal, shown + Math.max(dt * 0.03, (goal - shown) * (1 - Math.exp(-dt / 180))));
-    const v = Math.min(100, Math.round(shown));
-    count.textContent = v;
-    bar.style.width = v + '%';
-    if (v >= 100) return finishLoading();
-    requestAnimationFrame(tickCounter);
-  };
-  assets.forEach((src) => {
-    const im = new Image();
-    im.onload = im.onerror = () => { loaded++; };
-    im.src = src;
-  });
-  requestAnimationFrame(tickCounter);
-
-  let finished = false;
-  function finishLoading() {
-    if (finished) return;
-    finished = true;
-    const fontsReady = document.fonts ? document.fonts.ready : Promise.resolve();
-    Promise.race([fontsReady, new Promise((r) => setTimeout(r, 500))]).then(() => {
-      loader.classList.add('is-done');
-      setTimeout(() => {
-        document.body.classList.remove('is-loading');
-        document.body.classList.add('is-ready');
-        startCounters();
-      }, 350);
-      setTimeout(() => loader.classList.add('is-gone'), 1500);
-    });
-  }
-  setTimeout(() => { loaded = assets.length; }, 7000); // safety net on slow networks
-  loader.addEventListener('click', () => { if (performance.now() - started > 1200) { loaded = assets.length; shown = 100; } });
-
-  /* =========================================================
      HEADER, MENU, SCROLL
      ========================================================= */
   const header = $('#header');
   const progress = $('#scrollProgress');
   const toTop = $('#toTop');
-  const craftBg = $('[data-parallax]');
+  let scrollFrame = 0;
   const onScroll = () => {
+    scrollFrame = 0;
     const y = scrollY;
-    header.classList.toggle('is-solid', y > 20);
     const max = document.documentElement.scrollHeight - innerHeight;
-    progress.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+    progress.style.transform = `scaleX(${max > 0 ? Math.min(1, Math.max(0, y / max)) : 0})`;
+    header.classList.toggle('is-solid', y > 20);
     toTop.classList.toggle('is-on', y > innerHeight * 1.2);
-    if (craftBg && !reduced) {
-      const r = craftBg.parentElement.getBoundingClientRect();
-      if (r.bottom > 0 && r.top < innerHeight) {
-        const p = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
-        craftBg.style.transform = `translate3d(0, ${p * -80}px, 0) scale(1.05)`;
-      }
-    }
   };
-  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('scroll', () => {
+    if (!scrollFrame) scrollFrame = requestAnimationFrame(onScroll);
+  }, { passive: true });
   onScroll();
   toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
 
@@ -185,20 +129,6 @@
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   $$('.reveal').forEach((el) => io.observe(el));
 
-  /* ---------------- counters ---------------- */
-  function startCounters() {
-    $$('[data-count]').forEach((el) => {
-      const to = +el.dataset.count;
-      const t0 = performance.now();
-      const step = (t) => {
-        const k = Math.min(1, (t - t0) / 1600);
-        el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3)));
-        if (k < 1) requestAnimationFrame(step);
-      };
-      setTimeout(() => requestAnimationFrame(step), 900);
-    });
-  }
-
   /* ---------------- magnetic buttons ---------------- */
   if (finePointer && !reduced) {
     $$('.magnetic').forEach((b) => {
@@ -212,45 +142,77 @@
   }
 
   /* =========================================================
-     HERO — color switcher slideshow + 3D tilt + gold dust
+     HERO — color switcher slideshow + 3D tilt
      ========================================================= */
   const heroMedia = $('#heroMedia');
   const heroSw = $('#heroSwatches');
   const frame = $('#heroFrame');
   let heroIdx = 0;
+  let requestedHero = 0;
   let heroTimer;
-  HERO_SLIDES.forEach((s, i) => {
-    const p = byId(s.id);
-    const img = new Image();
-    img.src = s.img; img.alt = `${p.title} — ${COLORS[p.color].name}`;
-    if (i === 0) img.className = 'is-active';
-    heroMedia.appendChild(img);
-    const b = document.createElement('button');
-    b.className = 'swatch' + (i === 0 ? ' is-active' : '');
-    b.style.background = COLORS[p.color].hex;
-    b.setAttribute('aria-label', COLORS[p.color].name);
-    b.innerHTML = `<span class="swatch__tip">${COLORS[p.color].name}</span>`;
-    b.addEventListener('click', () => { showHero(i); restartHero(); });
-    heroSw.appendChild(b);
+  let heroTransition;
+  let heroVisible = false;
+  const heroImages = [heroMedia.querySelector('img')];
+  const swatches = HERO_SLIDES.map((slide, i) => {
+    const product = byId(slide.id);
+    const color = COLORS[product.color];
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'swatch' + (i === 0 ? ' is-active' : '');
+    button.style.background = color.hex;
+    button.setAttribute('aria-label', color.name);
+    button.setAttribute('aria-pressed', String(i === 0));
+    button.innerHTML = `<span class="swatch__tip">${color.name}</span>`;
+    button.addEventListener('click', () => { showHero(i); restartHero(); });
+    heroSw.appendChild(button);
+    return button;
   });
-  function showHero(i) {
+
+  async function showHero(i) {
+    requestedHero = i;
     if (i === heroIdx) return;
-    const imgs = $$('img', heroMedia);
-    const sws = $$('.swatch', heroSw);
-    imgs[heroIdx].classList.remove('is-active');
-    imgs[heroIdx].classList.add('is-leaving');
-    const prev = imgs[heroIdx];
-    setTimeout(() => prev.classList.remove('is-leaving'), 1300);
-    sws[heroIdx].classList.remove('is-active');
+    let img = heroImages[i];
+    if (!img) {
+      const slide = HERO_SLIDES[i];
+      const product = byId(slide.id);
+      img = new Image();
+      img.alt = `${product.title} — ${COLORS[product.color].name}`;
+      img.src = slide.img;
+      heroImages[i] = img;
+    }
+    try {
+      await img.decode();
+    } catch {
+      if (heroImages[i] === img) delete heroImages[i];
+      return;
+    }
+    if (requestedHero !== i || heroIdx === i) return;
+
+    const prev = heroImages[heroIdx];
+    clearTimeout(heroTransition);
+    heroMedia.querySelector('.is-leaving')?.classList.remove('is-leaving');
+    prev.classList.replace('is-active', 'is-leaving');
+    heroTransition = setTimeout(() => prev.classList.remove('is-leaving'), 1300);
+    swatches[heroIdx].classList.remove('is-active');
+    swatches[heroIdx].setAttribute('aria-pressed', 'false');
+    if (!img.parentNode) heroMedia.appendChild(img);
+    img.classList.add('is-active');
+    swatches[i].classList.add('is-active');
+    swatches[i].setAttribute('aria-pressed', 'true');
     heroIdx = i;
-    imgs[i].classList.add('is-active');
-    sws[i].classList.add('is-active');
   }
+
   function restartHero() {
     clearInterval(heroTimer);
-    heroTimer = setInterval(() => showHero((heroIdx + 1) % HERO_SLIDES.length), 4800);
+    if (heroVisible && !reduced && !document.hidden) {
+      heroTimer = setInterval(() => showHero((heroIdx + 1) % HERO_SLIDES.length), 4800);
+    }
   }
-  restartHero();
+  new IntersectionObserver(([entry]) => {
+    heroVisible = entry.isIntersecting;
+    restartHero();
+  }).observe(frame);
+  document.addEventListener('visibilitychange', restartHero);
   frame.addEventListener('click', () => openProduct(HERO_SLIDES[heroIdx].id));
   frame.style.cursor = 'pointer';
   if (finePointer && !reduced) {
@@ -267,43 +229,6 @@
     vis.addEventListener('mouseleave', () => { frame.style.setProperty('--rx', '0deg'); frame.style.setProperty('--ry', '0deg'); });
   }
 
-  // gold dust particles
-  (() => {
-    const cv = $('#dust');
-    if (!cv || reduced) return;
-    const ctx = cv.getContext('2d');
-    let W, H, parts, running = true;
-    const DPR = Math.min(2, devicePixelRatio || 1);
-    const resize = () => {
-      W = cv.clientWidth; H = cv.clientHeight;
-      cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-      const n = Math.round(Math.min(90, (W * H) / 16000));
-      parts = Array.from({ length: n }, () => spawn(true));
-    };
-    const spawn = (any) => ({
-      x: Math.random() * W, y: any ? Math.random() * H : H + 10,
-      r: Math.random() * 1.6 + 0.3, vy: -(Math.random() * 0.35 + 0.08), vx: (Math.random() - 0.5) * 0.15,
-      a: Math.random() * 0.6 + 0.2, t: Math.random() * Math.PI * 2,
-    });
-    const draw = () => {
-      if (!running) return;
-      ctx.clearRect(0, 0, W, H);
-      for (const p of parts) {
-        p.x += p.vx; p.y += p.vy; p.t += 0.03;
-        if (p.y < -10) Object.assign(p, spawn(false));
-        const tw = p.a * (0.6 + 0.4 * Math.sin(p.t));
-        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(232, 198, 128, ${tw})`;
-        ctx.shadowBlur = 8; ctx.shadowColor = 'rgba(217,180,106,.8)';
-        ctx.fill();
-      }
-      requestAnimationFrame(draw);
-    };
-    resize(); addEventListener('resize', resize);
-    new IntersectionObserver(([e]) => { const was = running; running = e.isIntersecting; if (running && !was) draw(); }).observe(cv);
-    draw();
-  })();
-
   /* =========================================================
      COLLECTION GRID + FILTERS
      ========================================================= */
@@ -314,7 +239,7 @@
   grid.innerHTML = PRODUCTS.map((p) => `
     <article class="card" data-id="${p.id}" data-cat="${p.cat}" tabindex="0" aria-label="${p.title} — ${COLORS[p.color].name}">
       <div class="card__media">
-        <img src="${p.img}" alt="${p.title} — ${COLORS[p.color].name}" loading="lazy" />
+        <img src="${p.img}" alt="${p.title} — ${COLORS[p.color].name}" loading="lazy" decoding="async" />
         <div class="card__badges">${p.badges.map((b, i) => `<span class="badge${i === 0 ? ' badge--solid' : ''}">${b}</span>`).join('')}</div>
         <button class="card__quick" data-quick>${iconBag}<span>اختار المقاس وزيد للسلة</span></button>
       </div>

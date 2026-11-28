@@ -10,39 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=El+Messiri:wght@500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=2" />
 </head>
-<body class="is-loading">
-
-  <!-- ================= CINEMATIC LOADER ================= -->
-  <div class="loader" id="loader" aria-hidden="true">
-    <div class="loader__curtain loader__curtain--top"></div>
-    <div class="loader__curtain loader__curtain--bottom"></div>
-    <div class="loader__stage">
-      <div class="loader__beam"></div>
-      <svg class="loader__mark" viewBox="0 0 160 160" aria-hidden="true">
-        <defs>
-          <linearGradient id="lg-loader" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#f6e2b0" />
-            <stop offset=".5" stop-color="#d9b46a" />
-            <stop offset="1" stop-color="#9c7434" />
-          </linearGradient>
-        </defs>
-        <circle class="loader__ring" cx="80" cy="80" r="74" />
-        <circle class="loader__ring loader__ring--inner" cx="80" cy="80" r="66" />
-        <path class="loader__crown" d="M44 70 L52 40 L66 56 L80 30 L94 56 L108 40 L116 70 Z" />
-        <path class="loader__crown loader__crown--base" d="M46 78 H114" />
-        <text class="loader__yg" x="80" y="120" text-anchor="middle">YG</text>
-      </svg>
-      <div class="loader__brand">
-        <span class="loader__name">YOUSSEF&nbsp;GADIRI</span>
-        <span class="loader__tag">جلد طبيعي · صنعة راقية</span>
-      </div>
-      <div class="loader__progress"><span id="loaderBar"></span></div>
-      <div class="loader__count"><span id="loaderCount">0</span>%</div>
-    </div>
-    <div class="grain"></div>
-  </div>
+<body>
 
   <!-- ================= TOP BAR + HEADER ================= -->
   <div class="topbar">
@@ -110,21 +80,20 @@
   <main id="top">
     <!-- ================= HERO ================= -->
     <section class="hero" id="hero">
-      <canvas class="hero__dust" id="dust"></canvas>
       <div class="hero__bgword" aria-hidden="true">GADIRI</div>
       <div class="container hero__grid">
         <div class="hero__copy">
-          <span class="eyebrow reveal-hero" style="--d:.05s">مجموعة الشتاء 2026</span>
+          <span class="eyebrow">مجموعة الشتاء 2026</span>
           <h1 class="hero__title">
-            <span class="line"><span class="reveal-hero" style="--d:.15s">جلد طبيعي.</span></span>
-            <span class="line"><span class="reveal-hero" style="--d:.3s">ضد الماء.</span></span>
-            <span class="line"><span class="reveal-hero gold-text" style="--d:.45s">وأناقة ما كتتعاودش.</span></span>
+            <span class="line"><span>جلد طبيعي.</span></span>
+            <span class="line"><span>ضد الماء.</span></span>
+            <span class="line"><span class="gold-text">وأناقة ما كتتعاودش.</span></span>
           </h1>
-          <p class="hero__lead reveal-hero" style="--d:.6s">
+          <p class="hero__lead">
             صبابط وبوط مصنوعين من الجلد الطبيعي 100%، مريحين طول النهار ومقاومين للشتا.
             اختار الموديل، اختار المقاس، والطلب كيوصلك حتى لباب الدار — والخلاص عند الاستلام.
           </p>
-          <div class="hero__ctas reveal-hero" style="--d:.75s">
+          <div class="hero__ctas">
             <a href="#collection" class="btn btn--gold magnetic">تسوق المجموعة
               <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
             </a>
@@ -133,17 +102,22 @@
               اطلب فالواتساب
             </a>
           </div>
-          <ul class="hero__stats reveal-hero" style="--d:.9s">
-            <li><b data-count="100">0</b><span>% جلد طبيعي</span></li>
+          <ul class="hero__stats">
+            <li><b>100</b><span>% جلد طبيعي</span></li>
             <li><b>350</b><span>درهم فقط</span></li>
             <li><b>0</b><span>درهم توصيل</span></li>
           </ul>
         </div>
 
-        <div class="hero__visual reveal-hero" style="--d:.35s">
+        <div class="hero__visual">
           <div class="frame" id="heroFrame">
             <div class="frame__border"></div>
-            <div class="frame__media" id="heroMedia"></div>
+            <div class="frame__media" id="heroMedia">
+              <img class="is-active" src="images/hero-black.webp"
+                srcset="images/hero-black-480.webp 480w, images/hero-black.webp 853w"
+                sizes="(max-width: 480px) calc(100vw - 32px), 440px"
+                width="853" height="1080" alt="بوط جلد طبيعي — أسود" fetchpriority="high" />
+            </div>
             <div class="frame__shine"></div>
             <div class="chip chip--a"><i>✦</i> جلد طبيعي 100%</div>
             <div class="chip chip--b"><i>💧</i> ضد الماء</div>
@@ -185,7 +159,7 @@
 
     <!-- ================= CRAFT / SPOTLIGHT ================= -->
     <section class="section craft" id="craft">
-      <div class="craft__bg" data-parallax style="background-image:url('images/hero-forest.jpg')"></div>
+      <img class="craft__bg" src="images/hero-forest.webp" alt="" loading="lazy" decoding="async" />
       <div class="craft__shade"></div>
       <div class="container craft__inner">
         <div class="craft__copy reveal">
@@ -228,7 +202,7 @@
     <section class="section store" id="store">
       <div class="container store__grid">
         <div class="store__media reveal">
-          <img src="images/p-slipon.jpg" alt="علبة Youssef Gadiri" loading="lazy" />
+          <img src="images/p-slipon.webp" alt="علبة Youssef Gadiri" loading="lazy" decoding="async" />
           <div class="store__badge">Youssef Gadiri<small>Casablanca</small></div>
         </div>
         <div class="store__copy reveal" style="--d:.1s">
@@ -455,6 +429,6 @@
     </defs>
   </svg>
 
-  <script src="assets/js/app.js"></script>
+  <script src="assets/js/app.js?v=2" defer></script>
 </body>
 </html>
